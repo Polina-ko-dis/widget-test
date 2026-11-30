@@ -28,7 +28,7 @@
       '<a class="gw5__service-link" data-allow-nav href="' + servicesUrl + '" aria-label="Услуги отеля" aria-describedby="gw5-services-description">' + createIcon(false) + '</a>' +
     '</div>' +
     '<button class="gw5__row gw5__chat" type="button" aria-controls="gw5-services-label gw5-chat-label" aria-expanded="true" aria-describedby="gw5-chat-description">' +
-      '<span class="gw5__label" id="gw5-chat-label"><strong>ИИ-помощник</strong><span class="gw5__description" id="gw5-chat-description">Помогу с бронью и другим</span></span>' + createIcon(true) +
+      '<span class="gw5__label" id="gw5-chat-label"><strong>ИИ-помощник</strong><span class="gw5__description" id="gw5-chat-description">Помогу с бронированием и другим</span></span>' + createIcon(true) +
     '</button>';
   document.body.appendChild(panel);
 

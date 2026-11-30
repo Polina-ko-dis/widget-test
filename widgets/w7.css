@@ -1,4 +1,4 @@
-.gw5{position:fixed;right:13px;bottom:17px;z-index:2147483000;width:260px;height:136px;
+.gw5{position:fixed;right:13px;bottom:17px;z-index:2147483000;width:320px;height:136px;
   max-width:calc(100vw - 26px);font-family:Arial,sans-serif;color:#172246;
   -webkit-tap-highlight-color:transparent;transition:width .35s ease,height .35s ease}
 .gw5 *{box-sizing:border-box}
@@ -23,7 +23,7 @@
 .gw5__label{display:flex;flex-direction:column;gap:2px;min-width:0;overflow:hidden;white-space:nowrap;
   font-size:15px;line-height:20px;text-shadow:0 1px 2px rgba(255,255,255,.55);transition:opacity .15s ease,color .18s ease}
 .gw5__label strong{font-weight:700}
-.gw5__description{font-size:14px;font-weight:400;line-height:18px}
+.gw5__description{font-size:14px;font-weight:400;line-height:18px;white-space:normal}
 .gw5__icon{position:relative;display:block;width:58px;height:58px;padding:3px;color:#1743EF;
   user-select:none;-webkit-user-select:none;transition:color .18s ease}
 .gw5__icon svg{display:block;width:52px;height:52px;fill:#fff;
