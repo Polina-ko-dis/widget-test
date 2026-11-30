@@ -24,11 +24,11 @@
   panel.innerHTML =
     '<div class="gw5__surface" aria-hidden="true"></div>' +
     '<div class="gw5__row gw5__services">' +
-      '<span class="gw5__label" id="gw5-services-label"><strong>Услуги</strong><span class="gw5__description" id="gw5-services-description">Дополните проживание</span></span>' +
+      '<span class="gw5__label" id="gw5-services-label"><strong>Услуги и сервисы</strong><span class="gw5__description" id="gw5-services-description">Закажите онлайн без звонков</span></span>' +
       '<a class="gw5__service-link" data-allow-nav href="' + servicesUrl + '" aria-label="Услуги отеля" aria-describedby="gw5-services-description">' + createIcon(false) + '</a>' +
     '</div>' +
     '<button class="gw5__row gw5__chat" type="button" aria-controls="gw5-services-label gw5-chat-label" aria-expanded="true" aria-describedby="gw5-chat-description">' +
-      '<span class="gw5__label" id="gw5-chat-label"><strong>ИИ-помощник</strong><span class="gw5__description" id="gw5-chat-description">Помогу с бронированием и другим</span></span>' + createIcon(true) +
+      '<span class="gw5__label" id="gw5-chat-label"><strong>ИИ-помощник</strong><span class="gw5__description" id="gw5-chat-description">Помогу с бронированием и заездом</span></span>' + createIcon(true) +
     '</button>';
   document.body.appendChild(panel);
 
