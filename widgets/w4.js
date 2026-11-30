@@ -18,9 +18,9 @@
       '</svg>' +
       '<img class="gw4__icon" src="' + base + 'icons/service-white.svg" alt="">' +
     '</a>' +
-    '<div class="gw4__hint" role="' + (solo ? 'tooltip' : 'group') + '" aria-label="Подсказка об услугах отеля">' +
-      '<span id="gw4-hint">Услуги отеля: СПА, баня, трансфер</span>' +
-      (solo ? '' : '<button class="gw4__close" type="button" aria-label="Закрыть подсказку об услугах"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 5.6 18.4 4 12 10.4 5.6 4 4 5.6l6.4 6.4L4 18.4 5.6 20l6.4-6.4 6.4 6.4 1.6-1.6-6.4-6.4z"/></svg></button>') +
+    '<div class="gw4__hint" role="group" aria-label="Подсказка об услугах отеля">' +
+      (solo ? '<span class="gw4__hint-copy" id="gw4-hint"><strong>Услуги и сервисы</strong><span>Закажите онлайн без звонков</span></span>' : '<span id="gw4-hint">Услуги отеля: СПА, баня, трансфер</span>') +
+      '<button class="gw4__close" type="button" aria-label="Закрыть подсказку об услугах"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 5.6 18.4 4 12 10.4 5.6 4 4 5.6l6.4 6.4L4 18.4 5.6 20l6.4-6.4 6.4 6.4 1.6-1.6-6.4-6.4z"/></svg></button>' +
     '</div>';
   document.body.appendChild(el);
   var hintClosed = false;
@@ -38,8 +38,16 @@
   }
   if (!solo) {
     document.documentElement.setAttribute('data-widget-services-hint', 'visible');
-    el.querySelector('.gw4__close').addEventListener('click', closeHint);
   }
+  el.querySelector('.gw4__close').addEventListener('click', function () {
+    var hint = el.querySelector('.gw4__hint');
+    var restoreFocus = hint.contains(document.activeElement);
+    hint.hidden = true;
+    var link = el.querySelector('.gw4__link');
+    link.removeAttribute('aria-describedby');
+    closeHint();
+    if (restoreFocus) link.focus({ preventScroll: true });
+  });
   el.classList.add('is-hint-visible');
   hintTimer = setTimeout(closeHint, solo ? 10000 : 5000);
 })();
